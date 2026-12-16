@@ -147,3 +147,4 @@ Input: bright
 Output:
 
 """
+#Note: The output is intentionally empty because this is where the LLM should generate its answer.
